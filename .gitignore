@@ -1,0 +1,30 @@
+.DS_Store
+Thumbs.db
+node_modules
+/dist
+server/data/db.json
+server/data/mall.db*
+# 管理员运行时上传的临时商品图片（保留预置商品图与 docs/screenshots/ 效果图）
+server/static/products/upload_*
+
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

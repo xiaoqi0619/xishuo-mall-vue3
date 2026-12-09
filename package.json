@@ -1,0 +1,51 @@
+{
+  "name": "xishuo-mall-vue3",
+  "version": "2.0.0",
+  "description": "戏说商城 — 基于 Vue 3 + TypeScript + Pinia + Express + Node.js 原生 SQLite 的全栈电商购物平台与商家管理后台",
+  "keywords": [
+    "vue3",
+    "typescript",
+    "pinia",
+    "vite",
+    "express",
+    "sqlite",
+    "ecommerce",
+    "admin-dashboard",
+    "fullstack"
+  ],
+  "author": "Xishuo Mall Contributors",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm run server\" \"npm run dev:web\"",
+    "dev:web": "vite",
+    "server": "node server/index.js",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host localhost --port 4173"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "nprogress": "^0.2.0",
+    "pinia": "^3.0.1",
+    "swiper": "^11.2.4",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/nprogress": "^0.2.3",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "concurrently": "^9.1.2",
+    "less": "^4.2.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vue-tsc": "^2.2.4"
+  }
+}

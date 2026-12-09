@@ -1,0 +1,176 @@
+/* 全局现代京东风视觉设计令牌 + 响应式基础排版 */
+:root {
+  --jd-red: #ff0f23;
+  --jd-red-hover: #e60018;
+  --jd-red-soft: rgba(255, 15, 35, 0.08);
+  --jd-orange-red: #fa2c19;
+  --jd-bg: #f5f6fa;
+  --jd-surface: #ffffff;
+  --jd-surface-muted: #f7f7f8;
+  --jd-border: #eceef3;
+  --jd-border-strong: #dfe2ea;
+  --jd-text: #1a1a1a;
+  --jd-text-secondary: #505259;
+  --jd-text-muted: #8c9099;
+  --jd-radius-xl: 16px;
+  --jd-radius-lg: 12px;
+  --jd-radius-md: 8px;
+  --jd-radius-sm: 6px;
+  --jd-shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.04);
+  --jd-shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --jd-container: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body, h1, h2, h3, h4, h5, h6, hr, p, blockquote,
+dl, dt, dd, ul, ol, li,
+pre, fieldset, legend, button, input, select, textarea, th, td {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--jd-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--jd-bg);
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+h1 { font-size: 20px; }
+h2 { font-size: 18px; }
+h3 { font-size: 15px; }
+h4, h5, h6 { font-size: 100%; }
+
+address, cite, dfn, em, var, i { font-style: normal; }
+b, strong { font-weight: 600; }
+small { font-size: 12px; }
+ul, ol { list-style: none; }
+
+a {
+  text-decoration: none;
+  color: var(--jd-text-secondary);
+  transition: color 0.18s ease;
+}
+
+a:hover {
+  color: var(--jd-red);
+}
+
+fieldset, img { border: none; }
+img { vertical-align: middle; }
+button, input, select, textarea { font-size: 100%; font-family: inherit; }
+button { cursor: pointer; }
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: var(--jd-border);
+}
+
+.py-container,
+.container {
+  width: 100%;
+  max-width: var(--jd-container);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 1240px) {
+  .py-container,
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* 统一京东价格与微标签样式 */
+.jd-price {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--jd-red);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.jd-price .jd-yen {
+  font-size: 14px;
+  font-weight: 600;
+  margin-right: 1px;
+}
+
+.jd-price .jd-int {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.jd-price .jd-dec {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.jd-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.jd-tag--subsidy {
+  background: linear-gradient(90deg, #009e60 0%, #00c47d 100%);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0 7px;
+  box-shadow: 0 2px 6px rgba(0, 168, 112, 0.24);
+}
+
+.jd-tag--flash {
+  background: linear-gradient(90deg, #ff5e00 0%, #ff0f23 100%);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.jd-orig-price {
+  font-size: 12px;
+  color: #9ba0aa;
+  text-decoration: line-through;
+  font-variant-numeric: tabular-nums;
+}
+
+#nprogress .bar {
+  background: var(--jd-red) !important;
+  height: 2px !important;
+}
+#nprogress .peg {
+  box-shadow: 0 0 10px var(--jd-red), 0 0 5px var(--jd-red) !important;
+}
