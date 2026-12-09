@@ -13,7 +13,12 @@
     "admin-dashboard",
     "fullstack"
   ],
-  "author": "Xishuo Mall Contributors",
+  "author": "xiaoqi0619",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaoqi0619/xishuo-mall-vue3.git"
+  },
+  "homepage": "https://github.com/xiaoqi0619/xishuo-mall-vue3#readme",
   "license": "MIT",
   "private": true,
   "type": "module",

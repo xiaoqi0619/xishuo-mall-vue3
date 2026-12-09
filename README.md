@@ -73,8 +73,8 @@ npm -v    # 示例输出：10.x.x
 在终端中依次执行以下 3 条命令：
 
 ```bash
-# 第一步：克隆仓库并进入项目根目录（建仓后将 <your-username> 替换为你的 GitHub 用户名）
-git clone https://github.com/<your-username>/xishuo-mall-vue3.git
+# 第一步：克隆仓库并进入项目根目录
+git clone https://github.com/xiaoqi0619/xishuo-mall-vue3.git
 cd xishuo-mall-vue3
 
 # 第二步：安装前后端全部依赖
